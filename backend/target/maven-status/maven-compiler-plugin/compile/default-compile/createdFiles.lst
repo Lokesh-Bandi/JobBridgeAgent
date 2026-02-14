@@ -1,0 +1,13 @@
+com/jobbridge/agent/service/LinkedInUrlBuilder.class
+com/jobbridge/agent/service/ReferralService$ParsedLlm.class
+com/jobbridge/agent/service/ReferralService.class
+com/jobbridge/agent/api/ReferralResponse.class
+com/jobbridge/agent/api/ReferralRequest.class
+com/jobbridge/agent/api/ReferralResponse$ReferralResponseBuilder.class
+com/jobbridge/agent/controller/ReferralController.class
+com/jobbridge/agent/JobBridgeAgentApplication.class
+com/jobbridge/agent/service/LlmService.class
+com/jobbridge/agent/service/RoleClassifier.class
+com/jobbridge/agent/config/WebConfig.class
+com/jobbridge/agent/service/MessageGenerator.class
+com/jobbridge/agent/api/ReferralRequest$ReferralRequestBuilder.class

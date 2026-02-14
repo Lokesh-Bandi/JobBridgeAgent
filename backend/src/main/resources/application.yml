@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: jobbridge-referral-agent
+
+# OpenAI-compatible API (OpenAI, Azure OpenAI, or local LLM)
+app:
+  llm:
+    base-url: ${OPENAI_API_BASE:https://api.openai.com}
+    api-key: ${OPENAI_API_KEY:}
+    model: ${OPENAI_MODEL:gpt-4o-mini}
+  # Optional: location to append to LinkedIn search (e.g. India). Extension can override via its own settings.
+  linkedin:
+    default-location: ${LINKEDIN_DEFAULT_LOCATION:}
